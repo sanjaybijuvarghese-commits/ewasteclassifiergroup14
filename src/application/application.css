@@ -1,0 +1,81 @@
+ 
+
+.root {
+    -fx-font-family: "Poppins Regular";
+    -fx-background-color: #eaf4f7;
+}
+
+.header {
+    -fx-background-color: #2f3e73;
+}
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.titled-pane > .title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-color: #e0e0e0;
+}
+
+.titled-pane > .title > .text {
+    -fx-font-size: 14px;
+}   
+.card {
+    -fx-background-color: white;
+    -fx-padding: 40;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2),10,0,0,4);
+}
+
+.text-field, .password-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #cfd8dc;
+}
+
+.login-btn {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.vbox-login {
+    -fx-background-image: url("Background.jpeg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+}
+.register-btn {
+    -fx-background-color: #2f3e73;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+.button {
+    -fx-font-family: "Poppins";
+}
+
+.label {
+    -fx-font-family: "Poppins";
+}
+
+.text-area {
+    -fx-font-family: "Poppins";
+}
+
+.tab {
+    -fx-font-family: "Poppins";
+}
+
+.titled-pane > .title > .text {
+    -fx-font-family: "Poppins";
+}
+
+.radio-button {
+    -fx-font-family: "Poppins";
+}
